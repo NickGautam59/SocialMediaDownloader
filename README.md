@@ -1,5 +1,26 @@
 # 🚀 Social Media Downloader
 
+## 🆕 V3 — Facebook + Reddit (Alpha 1)
+
+V3 introduces direct downloads as media is discovered, highest available quality, flexible date ranges, archive-based duplicate protection, live progress and an emoji-based terminal menu.
+
+**Start here:** [V3 installation and usage guide](README_V3.md)
+
+On Windows with Python 3.11+, run from the repository root:
+
+```powershell
+.\setup_v3.bat
+.\download_v3.bat
+```
+
+For video downloads, install FFmpeg and FFprobe as described in the V3 guide. V3 keeps its own environment and download archive. Instagram is not part of V3 yet.
+
+The original Facebook/Instagram downloader is preserved below.
+
+---
+
+## Original version (Facebook + Instagram)
+
 > **A powerful, privacy-friendly command-line downloader for Facebook & Instagram — powered by [gallery-dl](https://github.com/mikf/gallery-dl).**
 
 <p align="center">

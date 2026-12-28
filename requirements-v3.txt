@@ -1,0 +1,4 @@
+# Versions selected from upstream releases; update only after testing.
+gallery-dl==1.32.23
+yt-dlp==2026.12.12
+Pillow>=11.3,<14
